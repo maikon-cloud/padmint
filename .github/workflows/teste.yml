@@ -6,6 +6,6 @@ jobs:
     steps:
       - run: echo "linux ok"
   mac:
-    runs-on: macos-26
+    runs-on: macos-26-intel
     steps:
       - run: echo "mac ok"
